@@ -4,13 +4,14 @@ import { TranslateModule } from '@ngx-translate/core';
 
 import { AuthService } from '../../core/services/auth.service';
 import { LogoComponent } from '../../shared/components/logo/logo.component';
+import { SaltarContenidoComponent } from '../../shared/components/saltar-contenido/saltar-contenido.component';
 import { SelectorIdiomaComponent } from '../../shared/components/selector-idioma/selector-idioma.component';
 
 /** Estructura de las páginas públicas: encabezado de vidrio fijo + contenido. */
 @Component({
   selector: 'app-public-layout',
   standalone: true,
-  imports: [RouterOutlet, RouterLink, RouterLinkActive, TranslateModule, LogoComponent, SelectorIdiomaComponent],
+  imports: [RouterOutlet, RouterLink, RouterLinkActive, TranslateModule, LogoComponent, SelectorIdiomaComponent, SaltarContenidoComponent],
   templateUrl: './public-layout.component.html',
   styleUrl: './public-layout.component.css'
 })

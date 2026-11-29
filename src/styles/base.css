@@ -59,3 +59,6 @@ img, svg { max-width: 100%; display: block; }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
 }
+
+/* <main tabindex="-1"> recibe el foco al navegar (REQ-20): no hace falta dibujarle el anillo */
+[tabindex="-1"]:focus:not(:focus-visible) { outline: none; }
